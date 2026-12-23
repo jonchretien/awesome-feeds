@@ -300,6 +300,7 @@ node scripts/generate-opml.js
 + [Marco.org](https://marco.org/) ([feed](https://marco.org/rss))
 + [Matt Mullenweg](https://ma.tt) ([feed](https://ma.tt/feed/))
 + [M.G. Siegler](https://medium.com/@mgs) ([feed](https://medium.com/feed/@mgs))
++ [Mooncatcher Wire](https://www.mooncatcherwire.com/) ([feed](https://www.mooncatcherwire.com/feed.xml))
 + [Platformer](https://www.platformer.news/) ([feed](https://www.platformer.news/rss/))
 + [Sebastiaan de With](http://dewith.com) ([feed](http://dewith.com/feed/))
 + [Shawn Blanc](https://shawnblanc.net) ([feed](http://feeds.feedburner.com/shawnblanc))
